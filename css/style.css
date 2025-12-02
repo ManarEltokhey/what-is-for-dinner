@@ -1,0 +1,256 @@
+
+*,*::after,*::before{
+    box-sizing: border-box;
+   
+}
+body{
+    margin: 0;
+      font-family: "Poppins", sans-serif;
+         background-image: linear-gradient(to bottom, #FFFBEA,#FFFBEA);
+   
+}
+h3,p,h6{
+   margin: 0; 
+}
+img{
+    object-fit: cover;
+}
+h3{
+    font-size: 2rem;
+    font-weight: 500;
+}
+.diffAndCat{
+ border: 1px solid transparent;
+    border-radius: 15px;
+    width: fit-content;
+}
+.difficulty{
+    background-color: #DBFCE7;
+    color: #008236; 
+}
+.category{
+ background-color: #DBEAFE;
+    color:#3260EA;
+}
+.para{
+    color: #555F6E;
+    font-size: large;
+}
+.rating{
+    border: 1px solid transparent;
+    border-radius: 17px;
+    top:2%;
+    left: 2%;
+}
+.cooking{
+    bottom: 10px;
+    left: 0;
+    width: 85%;
+ border-radius: 12px;
+
+}
+.list-group-item {
+  border: none !important;
+}
+.number {
+  position: relative;
+  color: #494b4e;
+}
+.num1{
+ padding-left: 2.5rem; 
+  background-color: #FFF9EB;
+}
+.num2{
+ padding-left:4rem; 
+ background-color: white;
+}
+
+.circle {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background:#FF6900; 
+  color: #fff;         
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circle1{
+width: 1.5rem;
+  height: 1.5rem;
+ border-radius: 50%;
+  font-size: small;
+}
+.circle2{
+width: 3rem;
+  height: 3rem;
+ border-radius: 12px;
+  font-size: large;
+  font-weight: bold;
+}
+.scroller{
+  height: 350px;
+  overflow-y: auto;
+}
+
+.scroller::-webkit-scrollbar {
+  width: 8px;
+}
+.scroller::-webkit-scrollbar-thumb {
+ background: #FFDBD2;
+}
+.cal-box {
+  background: #F9FAFB;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+}
+
+.cal-key i {
+color: #F54A00;
+background-color: #FFEDD4;
+margin: auto;
+text-align: center;
+}
+
+.cal-key {
+  color:#101828;
+}
+.tip-card {
+  background: #FFF9EB;
+   color: #404A5B;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+    overflow: hidden; 
+}
+
+.icon-correct{
+  position: relative;
+  margin-right: 20px;
+}
+.icon-correct i {
+  color: white; 
+   position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+background-color: #E17100;
+font-size: small;
+border-radius: 50%;
+}
+.tip-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top:0;
+  bottom: 0;
+  width: 5px;
+  background: #FFA500; 
+ border-radius: 12px 0 0 12px;
+}
+.nav-link{
+    color: rgb(119, 119, 119);
+    position: relative;
+}
+.nav-link::before{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background-color:lightgray;
+    position: absolute;
+  left: 0;
+    bottom: -20px;
+}
+.active{
+    color: #F54A00 !important;
+    background-color: transparent !important;
+}
+.nav-link:focus:after{
+      content: '';
+    width: 100%;
+    height: 2px;
+    background-color:#F54A00;
+    position: absolute;
+  left: 0;
+    bottom: -3px;
+}
+.nav-link:hover{
+      color:#101828;
+}
+.bookmark{
+     color: #F54A00;
+     background-color: #FFD7A8;
+     position: relative;
+     width: 50px;
+     height: 50px;
+     border-radius: 12px;
+     margin-left: 10px;
+}
+.bookmark i{
+    font-size: medium;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.bookmark:hover{
+    background-color:  #f1b167;
+}
+.clock{
+    color: #F54A00;
+}
+.fire{
+    color: #FB2C36;
+}
+.people{
+    color: #2B7FFF;
+}
+.try{
+     background-image: linear-gradient(to right, #FF6800 , #E80005);
+color: white;
+padding: 12px;
+text-align: center;
+border: 1px solid transparent;
+border-radius: 12px;
+}
+.logo-circle {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(45deg, #ff6b0f, #ff3c00);
+  border-radius: 50%;
+}
+.logo{
+    border: 1px solid  #F54A00;
+}
+.logo-icons:hover{
+    color: #F54A00 !important;
+    cursor: pointer !important;
+}
+.triangle{
+    color: #FB2C36;
+}
+.long-prep h6{
+    color: #E7000B;
+}
+.long-prep p{
+    color: #E9101A;
+}
+.long-prep{
+    background-color: #FEF2F2;
+    border-radius: 12px;
+}
+.scroller-main{
+    height: fit-content;
+    overflow-y: auto;
+}
+.scroller-main::-webkit-scrollbar {
+  width: 8px;
+}
+.scroller-main::-webkit-scrollbar-thumb {
+ background: #FFDBD2;
+}
